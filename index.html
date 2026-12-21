@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chai &amp; Crumbs Café | Fresh Chai, Bakes &amp; Brunch in Mumbai</title>
+  <meta name="description" content="Chai & Crumbs is a cosy neighbourhood café in Bandra, Mumbai serving masala chai, specialty coffee, fresh bakes and all-day brunch. Reserve a table on WhatsApp.">
+  <meta property="og:title" content="Chai & Crumbs Café">
+  <meta property="og:description" content="Fresh chai, bakes and brunch in Bandra, Mumbai.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">☕ Chai &amp; Crumbs</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+        <a href="#reserve" class="btn btn-small">Reserve a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Bandra West, Mumbai · Open 8 AM to 11 PM</p>
+          <h1>Slow chai, warm bakes, <span>good company.</span></h1>
+          <p class="lead">A cosy neighbourhood café serving hand-brewed masala chai, specialty coffee, fresh-from-the-oven bakes and all-day brunch.</p>
+          <div class="hero-cta">
+            <a href="#reserve" class="btn">Reserve a table</a>
+            <a href="#menu" class="btn btn-ghost">See the menu</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>4.8★</strong><span>Google rating</span></li>
+            <li><strong>30+</strong><span>Daily bakes</span></li>
+            <li><strong>Free</strong><span>Wi-Fi &amp; sockets</span></li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="cup">
+            <div class="steam"><span></span><span></span><span></span></div>
+            <div class="cup-body"></div>
+            <div class="cup-handle"></div>
+            <div class="saucer"></div>
+          </div>
+          <div class="badge badge-1">🥐 Fresh at 8 AM</div>
+          <div class="badge badge-2">🌿 Veg &amp; vegan options</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <p class="eyebrow center">Our menu</p>
+        <h2 class="center">Guest favourites</h2>
+        <div class="tabs" role="tablist">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="drinks">Drinks</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="bakes">Bakes</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="brunch">Brunch</button>
+        </div>
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container two-col">
+        <div class="about-art" aria-hidden="true">
+          <div class="tile">🫖</div><div class="tile">🍰</div>
+          <div class="tile">🥪</div><div class="tile">☕</div>
+        </div>
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2>Made by hand, every single morning</h2>
+          <p>We started Chai &amp; Crumbs in 2019 with one stove, one oven and our grandmother's masala chai recipe. Today we bake over 30 items fresh each day and brew every cup to order.</p>
+          <ul class="features">
+            <li><span>✓</span> Locally sourced milk, spices and flour</li>
+            <li><span>✓</span> Quiet corners for working and reading</li>
+            <li><span>✓</span> Pet-friendly outdoor seating</li>
+            <li><span>✓</span> Catering for office meetings and parties</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <p class="eyebrow center">Reviews</p>
+        <h2 class="center">What our guests say</h2>
+        <div class="reviews">
+          <figure class="review">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The best masala chai in Bandra, and the almond croissant is unreal. My go-to place to work on weekends."</blockquote>
+            <figcaption>Priya S. · Google review</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Lovely staff, quick service and a calm vibe. We booked the corner table for a birthday and they decorated it for us."</blockquote>
+            <figcaption>Rahul M. · Zomato review</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars">★★★★☆</div>
+            <blockquote>"Great brunch menu with plenty of vegan options. The avocado toast and cold brew are a perfect combo."</blockquote>
+            <figcaption>Sara K. · Google review</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section alt">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Book in 30 seconds</p>
+          <h2>Reserve your table</h2>
+          <p>Fill in the form and it opens WhatsApp with your booking ready to send. We confirm within 15 minutes during opening hours.</p>
+          <div class="contact-cards">
+            <a class="contact-card" href="tel:+919800000000">📞 <span>+91 98000 00000</span></a>
+            <a class="contact-card" href="mailto:hello@chaiandcrumbs.example">✉️ <span>hello@chaiandcrumbs.example</span></a>
+          </div>
+        </div>
+        <form id="reserve-form" class="form" novalidate>
+          <label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+          <div class="row">
+            <label>Date<input type="date" name="date" required></label>
+            <label>Time<input type="time" name="time" required min="08:00" max="22:30"></label>
+          </div>
+          <label>Guests
+            <select name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+            </select>
+          </label>
+          <label>Note (optional)<textarea name="note" rows="3" placeholder="Birthday, window seat, high chair..."></textarea></label>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button type="submit" class="btn btn-block">Send booking on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="section">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Visit us</p>
+          <h2>Find us in Bandra</h2>
+          <p class="address">12 Hill Road, near Mehboob Studio,<br>Bandra West, Mumbai 400050</p>
+          <table class="hours">
+            <tr><td>Monday to Friday</td><td>8:00 AM to 10:30 PM</td></tr>
+            <tr><td>Saturday and Sunday</td><td>8:00 AM to 11:00 PM</td></tr>
+          </table>
+          <p class="open-status" id="open-status"></p>
+        </div>
+        <iframe class="map" title="Map of Bandra West, Mumbai" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=72.825%2C19.050%2C72.845%2C19.065&amp;layer=mapnik"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chai &amp; Crumbs Café. Demo website for a portfolio.</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/919800000000?text=Hi%20Chai%20%26%20Crumbs!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
